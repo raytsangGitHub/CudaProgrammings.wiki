@@ -5,4 +5,6 @@
 
 [CUDA C++ Programming Guide](https://docs.nvidia.com/cuda/cuda-c-programming-guide/index.html)
 
+[CUDA University Courses](https://developer.nvidia.com/educators/existing-courses)
+
 
