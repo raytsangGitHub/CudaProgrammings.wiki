@@ -3,3 +3,9 @@
 1. bandwidthTest.exe -> pass
 1. vecorAdd.exe -> pass
 1. nbody.exe -> GPU in action & visible workload
+
+**This confirms:**
+
+* CUDA Toolkit is correctly installed
+* Your drivers are compatible
+* Your GPU is fully usable for CUDA workloads
