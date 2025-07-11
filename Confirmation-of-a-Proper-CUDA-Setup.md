@@ -1,4 +1,4 @@
-## Run the following command in directory: C:\Program Files\NVIDIA GPU Computing Toolkit\cuda\v12.9\extras\demo_suite>
+### Run the following command in directory: C:\Program Files\NVIDIA GPU Computing Toolkit\cuda\v12.9\extras\demo_suite>
 1. deviceQuery.exe -> pass
 1. bandwidthTest.exe -> pass
 1. vecorAdd.exe -> pass
