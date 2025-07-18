@@ -1,0 +1,20 @@
+**List of Cuda Libraries:** 
+When you install the CUDA Toolkit, it includes:
+1. cuBLAS
+1. cuFFT
+1.  cuRAND
+1. cuSPARSE
+1. cuSOLVER
+1. Thrust
+1. PNN
+1. CUDA Samples
+Can be found in: :\Program Files\NVIDIA GPU Computing Toolkit\CUDA\vX.Y\
+
+Other libraries that support GPU but not install with the CUDA toolkits
+1. cuDNN
+1. TensorRT
+1. NCCL
+1. PyTouch
+1. TensorFlow
+1. Nsight Tools
+These are targeted packages for deep learning and advanced HPC use, need to download separately.
