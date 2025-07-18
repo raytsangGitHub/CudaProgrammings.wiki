@@ -13,9 +13,9 @@ Can be found in: :\Program Files\NVIDIA GPU Computing Toolkit\CUDA\vX.Y\
 Other libraries that support GPU but not install with the CUDA toolkits
 1. [cuDNN](https://developer.nvidia.com/cudnn)
 1. [TensorRT](https://developer.nvidia.com/tensorrt)
-1. NCCL
+1. [NCCL](https://developer.nvidia.com/nccl)
 1. PyTouch
 1. TensorFlow
-1. Nsight Tools
+1. [Nsight Tools](https://developer.nvidia.com/nsight-tools)
 
 These are targeted packages for deep learning and advanced HPC use, need to download separately.
