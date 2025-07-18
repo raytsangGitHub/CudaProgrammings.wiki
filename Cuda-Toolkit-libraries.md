@@ -17,4 +17,5 @@ Other libraries that support GPU but not install with the CUDA toolkits
 1. PyTouch
 1. TensorFlow
 1. Nsight Tools
+
 These are targeted packages for deep learning and advanced HPC use, need to download separately.
