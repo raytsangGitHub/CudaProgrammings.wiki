@@ -11,8 +11,8 @@ When you install the CUDA Toolkit, it includes:
 Can be found in: :\Program Files\NVIDIA GPU Computing Toolkit\CUDA\vX.Y\
 
 Other libraries that support GPU but not install with the CUDA toolkits
-1. cuDNN
-1. TensorRT
+1. [cuDNN](https://developer.nvidia.com/cudnn)
+1. [TensorRT](https://developer.nvidia.com/tensorrt)
 1. NCCL
 1. PyTouch
 1. TensorFlow
